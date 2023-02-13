@@ -77,3 +77,13 @@ A very basic process can consist of:
    * Use [SQL in Python](https://github.com/moja-global/GCBM.Belize/pull/7#issuecomment-1051436282)
 
    * Read a [case study](https://docs.google.com/document/d/1wKhmnXvP4mom1vaKz2gbVFzE_npyEDdmBtOTVinXX6Y/edit#heading=h.c7wb49aw32we) on how to interpret a forest's productivity
+
+#### 7. More detailed simulations
+
+   * Disturbance layers
+
+      * Watch the 3rd and onward videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
+
+   * Custom configurations
+
+      * See [GCBM.Belize](https://github.com/moja-global/GCBM.Belize)
