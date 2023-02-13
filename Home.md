@@ -4,6 +4,8 @@ A more condensed/basic process can consist of:
 
 1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
+   * See past contributors' exploratory data analysis notebooks [here](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024)
+
 2. Install an example version for training
 
 3. Select classifier (here it is LifeZone)
