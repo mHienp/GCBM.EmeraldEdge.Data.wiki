@@ -6,6 +6,9 @@ A more condensed/basic process can consist of:
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) of the Land Sector Datasets for how to get administrative and forest boundaries
    * Possible to use [Colaboratory](https://colab.research.google.com) to create installation-free Python notebooks
+      * At the start of every session, run this to get the geospatial analysis libraries
+
+    !pip install --upgrade geopandas pyshp shapely descartes rasterio
 
 2. Install an example version for training
 
