@@ -8,6 +8,9 @@ A more condensed/basic process can consist of:
 
 2. Install an example version for training
 
+   * [GCBM.Carpathians](https://github.com/moja-global/GCBM.Carpathians)
+   * [GCBM.Belize](https://github.com/moja-global/GCBM.Belize)
+
 3. Select classifier (here it is LifeZone)
 
 4. Review existing landscape, key tree species
