@@ -36,6 +36,8 @@ A very basic process can consist of:
 
    a) Approximate growth curves for key tree types of the forest of choice, using data from literature research
 
+   * Normalise by area to get comparable biomass values between species on a per hectare basis
+
    * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
 
    * Use [Excel Solver to solve initial guesses](https://www.youtube.com/watch?v=VU1waW2WD-E)
