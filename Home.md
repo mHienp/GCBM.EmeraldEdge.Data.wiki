@@ -34,9 +34,13 @@ A more condensed/basic process can consist of:
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
 
+   * Export to shape file
+
    b. Temperature layer
 
-   * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to work with raster layers
+   * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip raster layers
+
+   * Export to geotiff file
 
    c. Approximate growth curves for key forest types using data from literature research
 
@@ -45,6 +49,8 @@ A more condensed/basic process can consist of:
    * Volume to biomass conversion if necessary
 
       * See section 2.5.2.2 of [this paper](https://www.researchgate.net/publication/341041237_Modelling_forest_carbon_dynamics_for_REDD_using_the_Generic_Carbon_Budget_Model_GCBM_Pilot_Project_Los_Rios_Region_-_Chile) on using the transformation proposed by Boudewyn et al to convert from volume to biomass
+
+   * Export to csv file
 
 ### 5. Combine all new data, run system
 
