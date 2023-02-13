@@ -22,7 +22,7 @@ A very basic process can consist of:
 
    * [GCBM.Belize](https://github.com/moja-global/GCBM.Belize)
 
-   * Installation guide is in the GCBM_Standalone/documentation folder
+   * Installation guide is in the Standalone_GCBM/documentation folder
 
 #### 3. Select classifier (here it is LifeZone whereas it is LdSpp in the youtube tutorial)
 
