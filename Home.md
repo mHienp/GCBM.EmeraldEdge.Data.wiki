@@ -4,7 +4,7 @@ A more condensed/basic process can consist of:
 
 1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
-   * See past contributors' exploratory data analysis notebooks of the Land Sector Datasets [here](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024)
+   * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) of the Land Sector Datasets for how to get administrative and forest boundaries
 
 2. Install an example version for training
 
@@ -14,6 +14,7 @@ A more condensed/basic process can consist of:
 3. Select classifier (here it is LifeZone whereas it is LdSpp in the youtube tutorial)
 
    * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
+   * Modify the Tiler of a new simulation run as necessary
 
 4. Review existing landscape, key tree species
 
@@ -21,13 +22,18 @@ A more condensed/basic process can consist of:
 
       * Find the Holdridge Life zones dataset from the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
       * Clip the Holdridge Life zones dataset to the boundaries of the forest of choice
-      * See past contributors' exploratory data analysis notebooks for how to clip datasets [here](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024)
+      * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
 
-   b. Approximate growth curves for key forest types using data from literature research
+   b. Temperature layer
+      * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to work with raster layers
 
+   c. Approximate growth curves for key forest types using data from literature research
+
+      * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
       * Volume to biomass conversion if necessary
 
 5. Combine all new data, run system
+   * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
 6. Analyze results
 
