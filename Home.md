@@ -4,6 +4,8 @@ A very basic process can consist of:
 
 #### 1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
+   * [Description](https://github.com/moja-global/Land_Sector_Datasets/blob/master/Land_Sector_Data_Analysis/Land_Sector_Dataset_Description.md) of the datasets
+
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) of the Land Sector Datasets for how to get administrative and forest boundaries
 
    * Possible to use [Colaboratory](https://colab.research.google.com) to create installation-free Python notebooks
