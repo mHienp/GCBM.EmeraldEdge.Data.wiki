@@ -2,4 +2,4 @@ R version 4.1.2 is needed for the [Postprocessing code package](https://github.c
 
 * Follow the instructions from the link above
 
-* Run renv::restore() to install library packages
+* Run `renv::restore()` to install library packages
