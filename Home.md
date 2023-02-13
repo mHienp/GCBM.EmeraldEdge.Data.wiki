@@ -28,7 +28,7 @@ A very basic process can consist of:
 
 #### 3. Select classifier (here it is LifeZone whereas it is LdSpp in the youtube tutorial)
 
-   * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
+   * Watch the first three videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
    * Modify the Tiler of a new simulation run as necessary
 
@@ -78,7 +78,7 @@ A very basic process can consist of:
 
 #### 5. Combine all data, run system
 
-   * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
+   * Watch the first three videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
 #### 6. Analyze results
 
@@ -94,7 +94,7 @@ A very basic process can consist of:
 
    * Add disturbance layers
 
-      * Watch the 3rd and onward videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
+      * Watch the 4th and onward videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
    * Add custom configurations
 
