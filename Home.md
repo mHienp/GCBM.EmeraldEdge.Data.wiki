@@ -26,7 +26,7 @@ A more condensed/basic process can consist of:
 
 #### 4. Research key tree species and existing landscape
 
-   a. Approximate growth curves for key forest types using data from literature research
+   a. Approximate growth curves for key tree types of the forest of choice, using data from literature research
 
    * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
 
@@ -46,7 +46,7 @@ A more condensed/basic process can consist of:
 
    * Do not remove any columns
 
-   * Rename the DESC column to LifeZone (the classifier), this is to link with the Growth Curve csv file in step a.
+   * Rename the DESC column to LifeZone (the classifier), this is to link with the Growth Curve csv file in step a. when running a simulation
 
    * Remove or fill empty rows as necessary
 
