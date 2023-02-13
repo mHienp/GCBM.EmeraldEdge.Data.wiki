@@ -24,9 +24,19 @@ A more condensed/basic process can consist of:
 
    * Modify the Tiler of a new simulation run as necessary
 
-#### 4. Review existing landscape, key tree species
+#### 4. Research key tree species and existing landscape
 
-   a. Holdridge Life zones 
+   a. Approximate growth curves for key forest types using data from literature research
+
+   * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
+
+   * Volume to biomass conversion if necessary
+
+      * See section 2.5.2.2 of [this paper](https://www.researchgate.net/publication/341041237_Modelling_forest_carbon_dynamics_for_REDD_using_the_Generic_Carbon_Budget_Model_GCBM_Pilot_Project_Los_Rios_Region_-_Chile) on using the transformation proposed by Boudewyn et al to convert from volume to biomass
+
+   * Export to csv file
+
+   b. Holdridge Life zones 
 
    * Find the Holdridge Life zones dataset from the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
@@ -36,29 +46,21 @@ A more condensed/basic process can consist of:
 
    * Do not remove any columns
 
-   * Rename the DESC column to LifeZone (the classifier)
+   * Rename the DESC column to LifeZone (the classifier), this is to link with the Growth Curve csv file in step a.
 
    * Remove or fill empty rows as necessary
 
    * Add an Age column with all values as 0
 
+![](https://github.com/mHienp/GCBM.EmeraldEdge.Data/blob/main/img/LifeZone.png)
+
    * Export to shape file
 
-   b. Temperature layer
+   c. Temperature layer
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip raster layers and where to get the temperature dataset
 
-   * Export to geotiff file
-
-   c. Approximate growth curves for key forest types using data from literature research
-
-   * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
-
-   * Volume to biomass conversion if necessary
-
-      * See section 2.5.2.2 of [this paper](https://www.researchgate.net/publication/341041237_Modelling_forest_carbon_dynamics_for_REDD_using_the_Generic_Carbon_Budget_Model_GCBM_Pilot_Project_Los_Rios_Region_-_Chile) on using the transformation proposed by Boudewyn et al to convert from volume to biomass
-
-   * Export to csv file
+   * Export to geotiff file   
 
 #### 5. Combine all new data, run system
 
