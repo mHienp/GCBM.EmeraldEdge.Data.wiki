@@ -1,4 +1,4 @@
-Git Bash on Windows helps with multiple file changes at the same time and there is no quantity or size limit like with Github.
+Git Bash on Windows helps with multiple file changes and upload at the same time and there is no quantity or size limit like when uploading manually in Github.
 
 * Download at https://git-scm.com/downloads
 
