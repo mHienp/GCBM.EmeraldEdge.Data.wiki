@@ -42,7 +42,7 @@ A very basic process can consist of:
 
    * Use [Excel Solver to solve initial guesses](https://www.youtube.com/watch?v=VU1waW2WD-E)
 
-      * Plug these numbers into scipy.optimize.curve_fit()
+      * Possible to plug these numbers into scipy.optimize.curve_fit()
 
          * In the rare cases when scipy.optimize.curve_fit() can't fit with these numbers, run Excel Solver again for new values
 
