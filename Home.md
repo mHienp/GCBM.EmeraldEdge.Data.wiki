@@ -37,3 +37,5 @@ A more condensed/basic process can consist of:
 
 6. Analyze results
 
+   * Use the [GCBM.Belize Postprocessing R codes](https://github.com/moja-global/GCBM.Belize#postprocessing-and-sensitivity-analysis)
+
