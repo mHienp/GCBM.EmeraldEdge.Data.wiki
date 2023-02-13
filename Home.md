@@ -2,3 +2,21 @@ Refer to the [Generic Plan in Sprints to Implement of FLINT-Based MRV System](ht
 
 A more condensed/basic process can consist of:
 
+1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
+
+2. Install an example version for training
+
+3. Select classifier (here it is LifeZone)
+
+4. Review existing landscape, key tree species
+
+   a. Holdridge Life zones 
+
+   b. Approximate growth curves for key forest types using data from literature research
+
+      * Volume to biomass conversion if necessary
+
+5. Combine all new data, run system
+
+6. Analyze results
+
