@@ -60,7 +60,7 @@ A more condensed/basic process can consist of:
 
    * Export to geotiff file   
 
-#### 5. Combine all new data, run system
+#### 5. Combine all data, run system
 
    * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
