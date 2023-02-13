@@ -34,11 +34,19 @@ A more condensed/basic process can consist of:
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
 
+   * Do not remove any columns
+
+   * Rename the DESC column to LifeZone (the classifier)
+
+   * Remove or fill empty rows as necessary
+
+   * Add an Age column with all values as 0
+
    * Export to shape file
 
    b. Temperature layer
 
-   * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip raster layers
+   * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip raster layers and where to get the temperature dataset
 
    * Export to geotiff file
 
