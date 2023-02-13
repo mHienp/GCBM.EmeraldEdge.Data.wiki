@@ -2,28 +2,29 @@ Refer to the [Generic Plan in Sprints to Implement of FLINT-Based MRV System](ht
 
 A more condensed/basic process can consist of:
 
-1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
+### 1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) of the Land Sector Datasets for how to get administrative and forest boundaries
 
    * Possible to use [Colaboratory](https://colab.research.google.com) to create installation-free Python notebooks
+
       * At the start of every session, run this to get the geospatial analysis libraries
 
         `!pip install --upgrade geopandas pyshp shapely descartes rasterio`
 
-2. Install an example version for training
+### 2. Install an example version for training
 
    * [GCBM.Carpathians](https://github.com/moja-global/GCBM.Carpathians)
 
    * [GCBM.Belize](https://github.com/moja-global/GCBM.Belize)
 
-3. Select classifier (here it is LifeZone whereas it is LdSpp in the youtube tutorial)
+### 3. Select classifier (here it is LifeZone whereas it is LdSpp in the youtube tutorial)
 
    * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
    * Modify the Tiler of a new simulation run as necessary
 
-4. Review existing landscape, key tree species
+### 4. Review existing landscape, key tree species
 
    a. Holdridge Life zones 
 
@@ -43,11 +44,13 @@ A more condensed/basic process can consist of:
 
       * Volume to biomass conversion if necessary
 
-5. Combine all new data, run system
+          * See section 2.5.2.2 of [this paper](https://www.researchgate.net/publication/341041237_Modelling_forest_carbon_dynamics_for_REDD_using_the_Generic_Carbon_Budget_Model_GCBM_Pilot_Project_Los_Rios_Region_-_Chile) on using the transformation proposed by Boudewyn et al to convert from volume to biomass
+
+### 5. Combine all new data, run system
 
    * Watch the first two videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
-6. Analyze results
+### 6. Analyze results
 
    * Use the [GCBM.Belize Postprocessing R codes](https://github.com/moja-global/GCBM.Belize#postprocessing-and-sensitivity-analysis)
 
