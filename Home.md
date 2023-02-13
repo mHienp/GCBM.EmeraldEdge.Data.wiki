@@ -26,7 +26,7 @@ A more condensed/basic process can consist of:
 
 #### 4. Research key tree species and existing landscape
 
-   a. Approximate growth curves for key tree types of the forest of choice, using data from literature research
+   a) Approximate growth curves for key tree types of the forest of choice, using data from literature research
 
    * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
 
@@ -36,15 +36,13 @@ A more condensed/basic process can consist of:
 
    * Export to csv file
 
-   b. Holdridge Life zones 
+   b) Holdridge Life zones 
 
    * Find the Holdridge Life zones dataset from the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
    * Clip the Holdridge Life zones dataset to the boundaries of the forest of choice
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
-
-   * Do not remove any columns
 
    * Rename the DESC column to LifeZone (the classifier), this is to link with the Growth Curve csv file in step a. when running a simulation
 
@@ -56,7 +54,7 @@ A more condensed/basic process can consist of:
 
    * Export to shape file
 
-   c. Temperature layer
+   c) Temperature layer
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip raster layers and where to get the temperature dataset
 
