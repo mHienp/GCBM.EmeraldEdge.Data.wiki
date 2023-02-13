@@ -80,10 +80,12 @@ A very basic process can consist of:
 
 #### 7. More detailed simulations
 
-   * Disturbance layers
+   * Steps 1-4
+
+   * Add disturbance layers
 
       * Watch the 3rd and onward videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
-   * Custom configurations
+   * Add custom configurations
 
-      * See [GCBM.Belize](https://github.com/moja-global/GCBM.Belize)
+      * See [GCBM.Belize](https://github.com/moja-global/GCBM.Belize#custom-configuration-for-belize)
