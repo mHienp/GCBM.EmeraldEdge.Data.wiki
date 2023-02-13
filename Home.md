@@ -46,7 +46,7 @@ A very basic process can consist of:
 
    * Find the Holdridge Life zones dataset from the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
-   * Clip the Holdridge Life zones dataset to the boundaries of the forest of choice
+   * Clip the Holdridge Life zones dataset to the boundaries of the forest of choice, which were prepared in step 1
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
 
