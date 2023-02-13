@@ -16,9 +16,13 @@ A very basic process can consist of:
 
 #### 2. Install an example version for training
 
+   * [Installation tools](https://github.com/moja-global/GCBM.Carpathians/releases/tag/install_tools)
+
    * [GCBM.Carpathians](https://github.com/moja-global/GCBM.Carpathians)
 
    * [GCBM.Belize](https://github.com/moja-global/GCBM.Belize)
+
+   * Installation guide is in the GCBM_Standalone/documentation folder
 
 #### 3. Select classifier (here it is LifeZone whereas it is LdSpp in the youtube tutorial)
 
