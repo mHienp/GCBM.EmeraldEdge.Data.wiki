@@ -36,6 +36,12 @@ A very basic process can consist of:
 
    * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
 
+   * Use [Excel Solver to solve initial guesses](https://www.youtube.com/watch?v=VU1waW2WD-E)
+
+      * Plug these numbers into scipy.optimize()
+
+         * In the rare cases when scipy.optimize() can't fit with these numbers, run Excel Solver again for new values
+
    * Volume to biomass conversion if necessary
 
       * See section 2.5.2.2 of [this paper](https://www.researchgate.net/publication/341041237_Modelling_forest_carbon_dynamics_for_REDD_using_the_Generic_Carbon_Budget_Model_GCBM_Pilot_Project_Los_Rios_Region_-_Chile) on using the transformation proposed by Boudewyn et al to convert from volume to biomass
