@@ -5,6 +5,7 @@ A more condensed/basic process can consist of:
 1. Determine administrative and forest boundaries using the [Land Sector Datasets](https://datasets.mojaglobal.workers.dev/0:)
 
    * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) of the Land Sector Datasets for how to get administrative and forest boundaries
+   * Possible to use [Colaboratory](https://colab.research.google.com) to create installation-free Python notebooks
 
 2. Install an example version for training
 
@@ -39,4 +40,3 @@ A more condensed/basic process can consist of:
 
    * Use the [GCBM.Belize Postprocessing R codes](https://github.com/moja-global/GCBM.Belize#postprocessing-and-sensitivity-analysis)
    * Use [SQL in Python](https://github.com/moja-global/GCBM.Belize/pull/7#issuecomment-1051436282)
-
