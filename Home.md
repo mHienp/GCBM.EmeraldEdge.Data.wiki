@@ -89,3 +89,5 @@ A very basic process can consist of:
    * Add custom configurations
 
       * See [GCBM.Belize](https://github.com/moja-global/GCBM.Belize#custom-configuration-for-belize)
+
+   * Run the simulation and analyze results
