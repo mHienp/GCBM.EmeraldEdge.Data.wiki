@@ -17,5 +17,3 @@
 [Visualization in R](https://r4ds.had.co.nz/data-visualisation.html)
 
 [Format bibliography with Calico and Bibtex](https://github.com/saranda-2811/moja-global22/blob/main/cite.ipynb)
-
-[Difference between git add commands](https://stackoverflow.com/questions/572549/difference-between-git-add-a-and-git-add)
