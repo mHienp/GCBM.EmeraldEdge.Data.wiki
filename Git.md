@@ -18,7 +18,7 @@ Verify with
 
 `git config user.email`
 
-Clone Github repo to local machine
+#### Clone Github repo to local machine
 
 `git clone https://github.com/<github-username>/repo-name.git`
 
@@ -34,7 +34,7 @@ After working on and modifying files in local machine, verify changes with
 
 `git status`
 
-Stage changes
+#### Stage changes
 
 `git add file1 file2`
 
@@ -44,7 +44,7 @@ Verify that the chosen files have been staged
 
 `git status`
 
-Commit changes
+#### Commit changes
 
 `git commit -m "message about changes made"`
 
@@ -52,6 +52,6 @@ Verify commit
 
 `git status`
 
-Push to online Github repo
+#### Push to online Github repo
 
 `git push origin <branch-name>`
