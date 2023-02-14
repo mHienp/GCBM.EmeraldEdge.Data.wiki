@@ -8,7 +8,7 @@
 
 [CBM-CFS3 : A Model of Carbon Dynamics in Forestry and Land-Use Change Implementing IPCC Standards](https://www.researchgate.net/publication/223383526_CBM-CFS3_A_model_of_carbon-dynamics_in_forestry_and_land-use_change_implementing_IPCC_standards)
 
-[Global forest management data for 2015 at a 100 m resolution](https://www.nature.com/articles/s41597-022-01332-3#Sec10)
+[Global forest management data for 2015 at a 100 m resolution](https://www.nature.com/articles/s41597-022-01332-3)
 
 ---
 
