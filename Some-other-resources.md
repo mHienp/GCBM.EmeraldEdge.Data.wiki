@@ -2,4 +2,18 @@
 
 [Classification of the Climate Zone dataset](https://github.com/moja-global/Land_Sector_Datasets/blob/master/Data/Climate/IPCC_ClimateZoneMap.ipynb)
 
+[Tree Growth and Increment](https://fennerschool-associated.anu.edu.au/mensuration/BrackandWood1998/T_GROWTH.HTM)
+
+[Richards Growth Curve Demonstration (volume to age)](https://demonstrations.wolfram.com/RichardsGrowthCurve)
+
 [CBM-CFS3 : A Model of Carbon Dynamics in Forestry and Land-Use Change Implementing IPCC Standards](https://www.researchgate.net/publication/223383526_CBM-CFS3_A_model_of_carbon-dynamics_in_forestry_and_land-use_change_implementing_IPCC_standards)
+
+---
+
+[Convert geojson with nested lists to pandas dataframe](https://stackoverflow.com/questions/47113449/convert-geo-json-with-nested-lists-to-pandas-dataframe)
+
+[Visualization in R](https://r4ds.had.co.nz/data-visualisation.html)
+
+[Format bibliography with Calico and Bibtex](https://github.com/saranda-2811/moja-global22/blob/main/cite.ipynb)
+
+[Create a pull request](https://community.moja.global/community/code-contribution)
