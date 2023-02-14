@@ -38,6 +38,8 @@ Stage changes
 
 `git add file1 file2`
 
+* [other git add varieties](https://stackoverflow.com/questions/572549/difference-between-git-add-a-and-git-add)
+
 Verify that the chosen files have been staged
 
 `git status`
