@@ -100,6 +100,8 @@ A very basic process can consist of:
 
    * Add custom configurations
 
+      * Research woody biomass, AGB:BGB ratio, decay rate, mortality rate, probability and frequency of extreme events...
+
       * See [GCBM.Belize](https://github.com/moja-global/GCBM.Belize#custom-configuration-for-belize)
 
    * Run the simulation and analyze results
