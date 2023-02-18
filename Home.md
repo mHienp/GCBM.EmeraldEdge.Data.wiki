@@ -98,6 +98,8 @@ A very basic process can consist of:
 
    * Steps 1-4
 
+      * Use multiple growth curves
+
    * Add disturbance layers
 
       * Research fire events, invasive species, human economic activities...
