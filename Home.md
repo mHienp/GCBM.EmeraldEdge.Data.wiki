@@ -46,6 +46,8 @@ A very basic process can consist of:
 
          * In the rare cases when scipy.optimize.curve_fit() can't fit with these numbers, run Excel Solver again for new values
 
+         * Otherwise, populating a growth curve table in Excel does not result in much difference
+
    * Volume to biomass conversion if necessary
 
       * See section 2.5.2.2 of [this paper](https://www.researchgate.net/publication/341041237_Modelling_forest_carbon_dynamics_for_REDD_using_the_Generic_Carbon_Budget_Model_GCBM_Pilot_Project_Los_Rios_Region_-_Chile) on using the transformation proposed by Boudewyn et al to convert from volume to biomass
@@ -58,7 +60,7 @@ A very basic process can consist of:
 
    * Clip the Holdridge Life zones dataset to the boundaries of the forest of choice, which were prepared in step 1
 
-   * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
+      * See [past contributors' exploratory data analysis notebooks](https://github.com/moja-global/Handbook/issues/8#issuecomment-1328140024) for how to clip datasets 
 
    * Rename the DESC column to LifeZone (the classifier), this is to link with the Growth Curve csv file in step a. when running a simulation
 
