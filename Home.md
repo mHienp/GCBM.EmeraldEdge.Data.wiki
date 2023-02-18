@@ -42,7 +42,7 @@ A very basic process can consist of:
 
    * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
 
-   * Use [Excel Solver to solve initial guesses](https://www.youtube.com/watch?v=VU1waW2WD-E)
+   * Use [Excel Solver to solve initial guesses for curve fitting](https://www.youtube.com/watch?v=VU1waW2WD-E)
 
       * Possible to plug these numbers into scipy.optimize.curve_fit()
 
