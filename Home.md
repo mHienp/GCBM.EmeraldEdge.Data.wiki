@@ -96,6 +96,8 @@ A very basic process can consist of:
 
    * Add disturbance layers
 
+      * Research fire events, invasive species, human economic activities...
+
       * Watch the 4th and onward videos of the Tutorial to adapting the GCBM template on [mojaglobal's youtube channel](https://www.youtube.com/playlist?list=PL_WECUlMWiUkIxULZzFrnu0IrfUjFRRXK)
 
    * Add custom configurations
