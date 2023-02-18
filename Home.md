@@ -90,7 +90,9 @@ A very basic process can consist of:
 
    * Use the [GCBM.Belize Postprocessing R codes](https://github.com/moja-global/GCBM.Belize#postprocessing-and-sensitivity-analysis)
 
-   * Use [SQL in Python](https://github.com/moja-global/GCBM.Belize/pull/7#issuecomment-1051436282)
+   * Use [SQL in Python](https://github.com/moja-global/GCBM.Belize/pull/7#issuecomment-1051436282) for various indicators
+
+   * Use [Taswira](https://github.com/moja-global/taswira)
 
    * Read a [case study](https://docs.google.com/document/d/1wKhmnXvP4mom1vaKz2gbVFzE_npyEDdmBtOTVinXX6Y/edit#heading=h.c7wb49aw32we) on how to interpret a forest's productivity
 
