@@ -38,7 +38,7 @@ A very basic process can consist of:
 
    * Research amount of biomass for different age groups
 
-   * Normalise by area to get comparable biomass values between species on a per hectare basis
+      * Normalise by area to get comparable biomass values between species on a per hectare basis
 
    * See this [guide](https://github.com/derha/GCBM.Carpathians.Data/blob/main/Tabular_Data/Tabular_Data.ipynb)
 
