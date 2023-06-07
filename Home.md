@@ -1,4 +1,4 @@
-GCBM Documentation : This Wiki was created in an attempt to gather and give credits to sources.
+GCBM Documentation : This Wiki was created in an attempt to gather and `give credits` to sources.
 
 ---
 
