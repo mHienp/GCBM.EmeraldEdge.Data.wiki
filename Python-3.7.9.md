@@ -1,3 +1,0 @@
-Python 3.7.9 and related packages are specifically needed for the GCBM, which can be [installed in batches with all the other needed tools](https://github.com/moja-global/GCBM.Carpathians/releases/tag/install_tools).
-
-This is also why [Google Colab](https://colab.research.google.com) for notebooks is a good all-online tool for those who have never had Python installed and are unfamiliar with managing different versions and environments.
