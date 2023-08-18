@@ -1,6 +1,6 @@
 GCBM Documentation 
 
-* At an opensource project, we strive to collaborate in good faith. As such, it is generally understood that you make efforts to contribute and do not represent yourself as the original author of someone's work after a simple copypaste.
+* At an opensource project, we strive to collaborate in good faith. As such, it is generally understood that you do not represent yourself as the original author of someone's work after a simple copypaste.
 
 ---
 
