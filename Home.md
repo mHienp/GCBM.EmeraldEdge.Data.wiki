@@ -1,7 +1,5 @@
 GCBM Documentation 
 
-* At an opensource project, we strive to collaborate in good faith, all common simple courtesies : keeping promises, contributing reciprocally, and not representing oneself as the original author of someone's work after a simple copypaste
-
 ---
 
 Refer to the [Generic Plan in Sprints to Implement of FLINT-Based MRV System](https://moja.global/generic-plan-in-sprints-to-implement-of-flint-based-mrv-system) to get an idea of the GCBM implementation process.
