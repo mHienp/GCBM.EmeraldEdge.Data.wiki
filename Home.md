@@ -1,7 +1,5 @@
 Documentation 
 
-* Opensource projects encourage collaborations in good faith and it's generally understood that someone doesn't represent themselves as author of work they did not do. We can only strive not to be these individuals!
-
 ---
 
 Refer to the [Generic Plan in Sprints to Implement of FLINT-Based MRV System](https://moja.global/generic-plan-in-sprints-to-implement-of-flint-based-mrv-system) to get an idea of the GCBM implementation process.
