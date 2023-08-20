@@ -1,4 +1,6 @@
-GCBM Documentation 
+Documentation 
+
+* Opensource projects encourage collaborations in good faith and it's generally understood that someone doesn't represent themselves as author of work they did not do. We can only strive not to be these individuals!
 
 ---
 
