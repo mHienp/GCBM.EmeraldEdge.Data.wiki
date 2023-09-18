@@ -1,4 +1,6 @@
-Please see the steps in the [Documentation](https://github.com/mHienp/GCBM.EmeraldEdge.Data/wiki/Documentation) page on the side bar
+Please see the steps in the [Documentation](https://github.com/mHienp/GCBM.EmeraldEdge.Data/wiki/Documentation) page on the side bar →
+
+***
 
 Deployed site plan draft
 
