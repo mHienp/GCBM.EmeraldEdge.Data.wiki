@@ -1,7 +1,5 @@
 Documentation 
 
-* All materials are opensource, but giving credit and not representing oneself as the original author of work they did not write shows collaboration in good faith.
-
 ---
 
 Refer to the [Generic Plan in Sprints to Implement of FLINT-Based MRV System](https://moja.global/generic-plan-in-sprints-to-implement-of-flint-based-mrv-system) to get an idea of the GCBM implementation process.
